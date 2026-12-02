@@ -10,9 +10,7 @@
 
 有两个具体的麻烦。第一，Mission Control 只显示当前 Space，你把窗口丢到另一个桌面之后，它就从视野里消失了。第二，程序坞只列有 Dock 图标、且当前没被收起的 App，⌘Tab 则要一直按着键、还不给名字。这三个入口都在回答「我现在能切到哪」，但没有一个回答「我到底开了些什么」。
 
-> 下图与紧凑面板图为界面示意图（布局、尺寸、角标规则与真实界面一致，图标与 App 名为占位）；设置页为真机截图。
-
-![按 ⌥⌘M 打开的大面板（界面示意图，图标为占位）](https://raw.githubusercontent.com/lyonleeeee/MenuDeck/HEAD/assets/screenshot-1-large-panel.png)
+![按 ⌥⌘M 打开的大面板（真机截图）](https://raw.githubusercontent.com/lyonleeeee/MenuDeck/HEAD/assets/screenshot-1-large-panel.png)
 
 ## 快速开始
 
@@ -35,7 +33,7 @@ open build/MenuDeck.app
 
 **紧凑面板**（点菜单栏图标）：贴在图标正下方，图标 36px、四列，适合鼠标本来就在菜单栏上的场景。
 
-![点菜单栏图标弹出的紧凑面板（界面示意图，图标为占位）](https://raw.githubusercontent.com/lyonleeeee/MenuDeck/HEAD/assets/screenshot-2-compact-panel.png)
+![点菜单栏图标弹出的紧凑面板（真机截图）](https://raw.githubusercontent.com/lyonleeeee/MenuDeck/HEAD/assets/screenshot-2-compact-panel.png)
 
 位置这件事刻意分成两套：鼠标在菜单栏上时，眼睛也在那里，所以面板贴着图标；按热键时手在键盘上、眼睛在屏幕中央，所以面板居中。它不会「智能判断」，因为你永远能预测它会出现在哪。
 
@@ -111,7 +109,7 @@ A stack of app cards in your menu bar: one key press turns every running app on 
 
 Two concrete annoyances. Mission Control only shows the current Space, so a window you parked on another desktop simply disappears. The Dock only lists apps with a Dock icon that are not hidden, and ⌘Tab requires holding a key and shows no names. All three answer "what can I switch to right now" — none answers "what do I actually have open".
 
-![The large panel, opened with ⌥⌘M (UI mockup, placeholder icons)](https://raw.githubusercontent.com/lyonleeeee/MenuDeck/HEAD/assets/screenshot-1-large-panel.png)
+![The large panel, opened with ⌥⌘M (real capture)](https://raw.githubusercontent.com/lyonleeeee/MenuDeck/HEAD/assets/screenshot-1-large-panel.png)
 
 ## Quick start
 
@@ -132,7 +130,7 @@ Drag it into `/Applications` if you want launch-at-login. Prebuilt zips are on [
 
 **Compact** (menu bar icon): a 4-column popover directly under the icon, for when your cursor is already up there.
 
-![The compact popover under the menu bar icon (UI mockup, placeholder icons)](https://raw.githubusercontent.com/lyonleeeee/MenuDeck/HEAD/assets/screenshot-2-compact-panel.png)
+![The compact popover under the menu bar icon (real capture)](https://raw.githubusercontent.com/lyonleeeee/MenuDeck/HEAD/assets/screenshot-2-compact-panel.png)
 
 The two positions are deliberate: cursor on the menu bar means eyes are there too, so the panel attaches to the icon; a hotkey means hands are on the keyboard and eyes are centred. It never "smartly" picks a side — you can always predict where it appears.
 
