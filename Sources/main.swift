@@ -66,14 +66,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private func setupStatusItem() {
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
         guard let button = statusItem.button else { return }
-        if let symbol = NSImage(systemSymbolName: "square.grid.2x2.fill", accessibilityDescription: "MenuBox") {
+        if let symbol = NSImage(systemSymbolName: "square.grid.2x2.fill", accessibilityDescription: "MenuDeck") {
             button.image = symbol
         } else if let path = Bundle.main.path(forResource: "icon_menubar", ofType: "png"),
                   let img = NSImage(contentsOfFile: path) {
             img.isTemplate = true
             button.image = img
         }
-        button.toolTip = "MenuBox — 所有在跑的 App"
+        button.toolTip = "MenuDeck — 所有在跑的 App"
         button.target = self
         button.action = #selector(statusItemClicked(_:))
         button.sendAction(on: [.leftMouseUp, .rightMouseUp])
@@ -107,11 +107,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         statusMenu.addItem(repo)
         statusMenu.addItem(.separator())
 
-        let about = NSMenuItem(title: "关于 MenuBox", action: #selector(openSettings), keyEquivalent: "")
+        let about = NSMenuItem(title: "关于 MenuDeck", action: #selector(openSettings), keyEquivalent: "")
         about.target = self
         statusMenu.addItem(about)
 
-        let quit = NSMenuItem(title: "退出 MenuBox", action: #selector(quit), keyEquivalent: "q")
+        let quit = NSMenuItem(title: "退出 MenuDeck", action: #selector(quit), keyEquivalent: "q")
         quit.target = self
         statusMenu.addItem(quit)
     }
@@ -183,8 +183,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         let s = Settings.shared
         let combo = HotKeyManager.describe(code: s.hotKeyCode, mods: s.hotKeyMods)
         statusItem.button?.toolTip = HotKeyManager.shared.isRegistered
-            ? "MenuBox — 所有在跑的 App（\(combo)）"
-            : "MenuBox — 热键 \(combo) 被占用，请在设置里换一个"
+            ? "MenuDeck — 所有在跑的 App（\(combo)）"
+            : "MenuDeck — 热键 \(combo) 被占用，请在设置里换一个"
     }
 }
 

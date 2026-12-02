@@ -44,7 +44,7 @@ final class AppCatalog {
     func noteActivation(_ app: NSRunningApplication) {
         guard let bid = app.bundleIdentifier, !bid.isEmpty else { return }
         // 不记录自己：面板弹出时本体会被激活，会污染排序
-        if bid == (Bundle.main.bundleIdentifier ?? "local.menubox.app") { return }
+        if bid == (Bundle.main.bundleIdentifier ?? "com.lyonlee.menudeck") { return }
         recency.removeAll { $0 == bid }
         recency.insert(bid, at: 0)
         if recency.count > 30 { recency = Array(recency.prefix(30)) }
@@ -52,7 +52,7 @@ final class AppCatalog {
     }
 
     func snapshot() -> [AppEntry] {
-        let selfBID = Bundle.main.bundleIdentifier ?? "local.menubox.app"
+        let selfBID = Bundle.main.bundleIdentifier ?? "com.lyonlee.menudeck"
         let includeAccessory = Settings.shared.includeAccessory
 
         let wins = CGWindowListCopyWindowInfo([.optionAll], kCGNullWindowID) as? [[String: Any]] ?? []

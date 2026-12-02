@@ -1,7 +1,7 @@
 import Cocoa
 
 extension Notification.Name {
-    static let menuBoxSettingsChanged = Notification.Name("MenuBoxSettingsChanged")
+    static let menuBoxSettingsChanged = Notification.Name("MenuDeckSettingsChanged")
 }
 
 enum DisplayStyle: Int {

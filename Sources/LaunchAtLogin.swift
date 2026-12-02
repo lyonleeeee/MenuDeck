@@ -18,7 +18,7 @@ enum LaunchAtLogin {
             }
             return true
         } catch {
-            NSLog("MenuBox: 开机自启设置失败 \(error.localizedDescription)")
+            NSLog("MenuDeck: 开机自启设置失败 \(error.localizedDescription)")
             return false
         }
     }

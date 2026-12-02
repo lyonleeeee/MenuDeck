@@ -1,0 +1,19 @@
+name: 功能建议
+description: 想要一个新能力
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你遇到的具体场景
+      description: 先说场景，再说功能——没有场景的功能通常不会被采纳
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你希望它怎么工作
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 你现在怎么绕过这个问题的

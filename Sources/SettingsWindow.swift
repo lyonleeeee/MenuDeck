@@ -11,11 +11,11 @@ final class SettingsWindowController: NSWindowController {
         let win = NSWindow(contentRect: NSRect(x: 0, y: 0, width: 780, height: 580),
                            styleMask: [.titled, .closable, .resizable, .fullSizeContentView],
                            backing: .buffered, defer: false)
-        win.title = "MenuBox 设置"
+        win.title = "MenuDeck 设置"
         win.titlebarAppearsTransparent = true
         win.isReleasedWhenClosed = false
         win.minSize = NSSize(width: 700, height: 500)
-        win.setFrameAutosaveName("MenuBoxSettingsWindow")
+        win.setFrameAutosaveName("MenuDeckSettingsWindow")
         win.center()
         self.init(window: win)
         buildUI()
@@ -135,7 +135,7 @@ final class SettingsWindowController: NSWindowController {
             sender.state = want ? .off : .on
             let alert = NSAlert()
             alert.messageText = "开机自启动设置失败"
-            alert.informativeText = "请先把 MenuBox.app 放进「应用程序」文件夹再试一次。"
+            alert.informativeText = "请先把 MenuDeck.app 放进「应用程序」文件夹再试一次。"
             alert.runModal()
         }
     }
@@ -258,7 +258,7 @@ final class SettingsWindowController: NSWindowController {
     private func buildAbout() -> NSView {
         let reset = NSButton(title: "恢复默认设置", target: self, action: #selector(resetSettings(_:)))
         reset.bezelStyle = .rounded
-        let quit = NSButton(title: "退出 MenuBox", target: self, action: #selector(quitApp(_:)))
+        let quit = NSButton(title: "退出 MenuDeck", target: self, action: #selector(quitApp(_:)))
         quit.bezelStyle = .rounded
         let check = NSButton(title: "检查更新", target: self, action: #selector(checkUpdates(_:)))
         check.bezelStyle = .rounded
@@ -271,7 +271,7 @@ final class SettingsWindowController: NSWindowController {
         info.font = .systemFont(ofSize: 11)
         info.textColor = .secondaryLabelColor
         return stack([
-            sectionLabel("MenuBox"),
+            sectionLabel("MenuDeck"),
             row("版本", control: NSTextField(labelWithString: AppInfo.versionText)),
             row("说明", control: info),
             row("更新与源码", control: links),

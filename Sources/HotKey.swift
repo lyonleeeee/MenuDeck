@@ -25,7 +25,7 @@ final class HotKeyManager {
         let id = EventHotKeyID(signature: OSType(0x4D42_4F58), id: 1)  // 'MBOX'
         let status = RegisterEventHotKey(code, mods, id, GetApplicationEventTarget(), 0, &hotKeyRef)
         lastError = status
-        if status != noErr { NSLog("MenuBox: 热键注册失败 \(status)") }
+        if status != noErr { NSLog("MenuDeck: 热键注册失败 \(status)") }
         return status == noErr
     }
 
