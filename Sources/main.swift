@@ -66,12 +66,15 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private func setupStatusItem() {
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
         guard let button = statusItem.button else { return }
-        if let symbol = NSImage(systemSymbolName: "square.grid.2x2.fill", accessibilityDescription: "MenuDeck") {
-            button.image = symbol
-        } else if let path = Bundle.main.path(forResource: "icon_menubar", ofType: "png"),
-                  let img = NSImage(contentsOfFile: path) {
+        // 与 App 图标呼应的「叠卡片」模板图标（36px 资源按 18pt 渲染，Retina 清晰）；
+        // 资源缺失时退回系统 2×2 网格符号。
+        if let url = Bundle.main.url(forResource: "icon_menubar", withExtension: "png"),
+           let img = NSImage(contentsOf: url) {
+            img.size = NSSize(width: 18, height: 18)
             img.isTemplate = true
             button.image = img
+        } else if let symbol = NSImage(systemSymbolName: "square.grid.2x2.fill", accessibilityDescription: "MenuDeck") {
+            button.image = symbol
         }
         button.toolTip = "MenuDeck — 所有在跑的 App"
         button.target = self
