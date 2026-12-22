@@ -23,5 +23,7 @@ cp Info.plist "$APP/Contents/Info.plist"
 [ -f icon_src/icon_menubar.png ] && cp icon_src/icon_menubar.png "$APP/Contents/Resources/icon_menubar.png"
 chmod +x "$APP/Contents/MacOS/MenuDeck"
 codesign --force --deep --sign - "$APP" 2>/dev/null || true
+# 构建产物不进入 Spotlight，避免与 /Applications/MenuDeck.app 重复出现
+touch build/.metadata_never_index
 echo "==> 完成：$APP"
 lipo -info "$APP/Contents/MacOS/MenuDeck" || true
