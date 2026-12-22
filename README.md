@@ -19,8 +19,8 @@
 ```bash
 git clone https://github.com/lyonleeeee/MenuDeck.git
 cd MenuDeck
-./scripts/build.sh          # 产出 build/MenuDeck.app（arm64 + x86_64 通用）
-open build/MenuDeck.app
+./scripts/build.sh          # 产出 .build/MenuDeck.app（arm64 + x86_64 通用）
+open .build/MenuDeck.app
 ```
 
 拖进 `/Applications` 后可在设置里打开开机自启。
@@ -91,8 +91,8 @@ App 右键：显示所有窗口、隐藏、在访达中显示。
 ## 性能基线
 
 ```bash
-./build/MenuDeck.app/Contents/MacOS/MenuDeck --selftest   # 枚举耗时 + 当前可见 App
-./build/MenuDeck.app/Contents/MacOS/MenuDeck --stress 40  # 开关面板耗时 + 常驻内存
+./.build/MenuDeck.app/Contents/MacOS/MenuDeck --selftest   # 枚举耗时 + 当前可见 App
+./.build/MenuDeck.app/Contents/MacOS/MenuDeck --stress 40  # 开关面板耗时 + 常驻内存
 ```
 
 参考值：枚举 2.2–2.4 ms、开关一次 7–8 ms、常驻 76 MB。改代码后请复测，明显退化就是 bug。
@@ -127,7 +127,7 @@ Requires macOS 13+ and the Xcode command line tools (`xcode-select --install`). 
 git clone https://github.com/lyonleeeee/MenuDeck.git
 cd MenuDeck
 ./scripts/build.sh
-open build/MenuDeck.app
+open .build/MenuDeck.app
 ```
 
 Drag it into `/Applications` if you want launch-at-login.

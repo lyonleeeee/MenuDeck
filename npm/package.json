@@ -1,6 +1,6 @@
 {
   "name": "menudeck",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "MenuDeck installer: a macOS menu bar deck of running app cards — one hotkey (⌥⌘M) to see and switch to every running app across Spaces and displays.",
   "license": "MIT",
   "bin": {

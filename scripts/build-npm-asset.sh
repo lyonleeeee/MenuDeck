@@ -14,5 +14,5 @@ fi
 
 mkdir -p npm/assets
 rm -f npm/assets/MenuDeck-*.zip
-ditto -c -k --sequesterRsrc --keepParent build/MenuDeck.app "npm/assets/MenuDeck-${VERSION}.zip"
+ditto -c -k --sequesterRsrc --keepParent .build/MenuDeck.app "npm/assets/MenuDeck-${VERSION}.zip"
 ls -lh "npm/assets/MenuDeck-${VERSION}.zip"
