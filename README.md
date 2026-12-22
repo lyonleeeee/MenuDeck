@@ -25,6 +25,14 @@ open build/MenuDeck.app
 
 拖进 `/Applications` 后可在设置里打开开机自启。
 
+不想自己编译，可以用 npm 一键安装到 `/Applications`（包内自带通用二进制，无需 Xcode）：
+
+```bash
+npx menudeck
+```
+
+可选参数：`--no-open`（装完不启动）、`--force`（覆盖已有版本）、`--dir <目录>`（装到别处）、`menudeck uninstall`（卸载）。
+
 也可以从 [Releases](https://github.com/lyonleeeee/MenuDeck/releases/latest) 下载 zip。当前构建为 ad-hoc 签名、未公证，首次打开若被 Gatekeeper 拦下：系统设置 → 隐私与安全性 → 仍要打开，或 `xattr -dr com.apple.quarantine /Applications/MenuDeck.app`。
 
 ## 两种面板
@@ -122,7 +130,17 @@ cd MenuDeck
 open build/MenuDeck.app
 ```
 
-Drag it into `/Applications` if you want launch-at-login. Prebuilt zips are on [Releases](https://github.com/lyonleeeee/MenuDeck/releases/latest); they are ad-hoc signed and not notarized, so Gatekeeper will ask once — open System Settings → Privacy & Security → Open Anyway, or run `xattr -dr com.apple.quarantine /Applications/MenuDeck.app`.
+Drag it into `/Applications` if you want launch-at-login.
+
+No Xcode? Install the universal app into `/Applications` from npm:
+
+```bash
+npx menudeck
+```
+
+Options: `--no-open`, `--force`, `--dir <path>`, and `menudeck uninstall`.
+
+Prebuilt zips are on [Releases](https://github.com/lyonleeeee/MenuDeck/releases/latest); they are ad-hoc signed and not notarized, so Gatekeeper will ask once — open System Settings → Privacy & Security → Open Anyway, or run `xattr -dr com.apple.quarantine /Applications/MenuDeck.app`.
 
 ## Two panels
 

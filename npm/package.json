@@ -1,0 +1,38 @@
+{
+  "name": "menudeck",
+  "version": "1.0.1",
+  "description": "MenuDeck installer: a macOS menu bar deck of running app cards — one hotkey (⌥⌘M) to see and switch to every running app across Spaces and displays.",
+  "license": "MIT",
+  "bin": {
+    "menudeck": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "assets",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lyonleeeee/MenuDeck.git",
+    "directory": "npm"
+  },
+  "homepage": "https://github.com/lyonleeeee/MenuDeck#readme",
+  "bugs": {
+    "url": "https://github.com/lyonleeeee/MenuDeck/issues"
+  },
+  "keywords": [
+    "menudeck",
+    "macos",
+    "menu-bar",
+    "app-switcher",
+    "launcher",
+    "hotkey",
+    "installer"
+  ]
+}
